@@ -2,6 +2,8 @@
 
 Node + TypeScript + Hono, on AWS Lambda and DynamoDB. A short code is 7 random base62 characters, written only if it is free.
 
+Accompanying article: [Building a URL shortener designed for 1.2M requests per second](https://learnitmyway.com/url-shortener/)
+
 ## Architecture
 
 ![Architecture: Client to CloudFront, which serves the web page from S3 and calls the Lambda function, which reads and writes the urls table in DynamoDB](docs/architecture.svg)
